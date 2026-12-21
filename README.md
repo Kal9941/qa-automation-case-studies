@@ -13,7 +13,7 @@
 
 | Suite | Stack | Tests | Headline result |
 | :--- | :--- | ---: | :--- |
-| [Web CRM platform](#1--web-crm-platform--e2e-api-contracts--load) | Cypress 15 · k6 · Zod | 1,190 | Every spec runs offline on recorded mocks or against the live backend without code changes; weekly mock drift check |
+| [Web CRM platform](#1--web-crm-platform--e2e-api-contracts--load) | Cypress 15 · k6 · Zod · Jira | 1,190 | Every spec runs offline on recorded mocks or against the live backend without code changes; weekly mock drift check |
 | [Native Android app](#2--native-android-app--jetpack-compose) | Appium 3.8 · UiAutomator2 · WebdriverIO · Cucumber | 198 | No XPath in the suite; full regression: 187 of 193 executions passed, the 6 failures traced to data, emulator load and a backend outage |
 | [Legacy Windows ERP](#3--legacy-windows-erp--win32--delphi-vcl) | Appium Windows Driver · WebdriverIO · Cucumber | 24 | Reference spec down from 4m18s to 1m55s; prices on screen checked against an independent calculation model |
 
@@ -34,6 +34,7 @@ All three suites are governed by the [Agents Context Framework](https://github.c
 | **Performance SLA** | k6 scripts for login, dashboard and queue endpoints | The run fails when p95 goes above 500 ms (800 ms for login) |
 | **Route coverage audit** | Script that scans the backend controllers | Every registered route is checked against the specs that cover it |
 | **Permissions** | Two-sided RBAC checks: the API refuses and the UI hides | Each permission proven in both directions |
+| **Team workflow (Jira)** | Scrum sprints in Jira: stories refined and validated against their acceptance criteria; defects filed with evidence and steps to reproduce; automated scenarios linked to their Jira issues | Every test traces back to the story or defect it covers |
 
 ```mermaid
 graph TD
