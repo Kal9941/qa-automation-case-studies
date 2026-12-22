@@ -17,7 +17,7 @@
 | [Native Android app](#2--native-android-app--jetpack-compose) | Appium 3.8 · UiAutomator2 · WebdriverIO · Cucumber | 198 | No XPath in the suite; full regression: 187 of 193 executions passed, the 6 failures traced to data, emulator load and a backend outage |
 | [Legacy Windows ERP](#3--legacy-windows-erp--win32--delphi-vcl) | Appium Windows Driver · WebdriverIO · Cucumber | 24 | Reference spec down from 4m18s to 1m55s; prices on screen checked against an independent calculation model |
 
-All three suites are governed by the [Agents Context Framework](https://github.com/Kal9941/agents-context-framework): AI coding agents work under written, linted rules with a hot/cold project memory (startup context 80% to 90% smaller in these projects).
+All three suites are governed by the [Agents Context Framework](https://github.com/Kal9941/agents-context-framework): AI coding agents work under written, linted rules with a hot/cold project memory (startup context 81% to 91% smaller in these projects).
 
 ---
 
