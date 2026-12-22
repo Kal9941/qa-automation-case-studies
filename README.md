@@ -101,7 +101,7 @@ graph TD
 
 ## 🔒 Why there is no code here
 
-These suites were written as an employee, against the employer's products, backend and data. Under the Brazilian Software Law (Lei 9.609/98, art. 4), that code belongs to the employer, and my privacy commitments cover any data the tests touch. The repositories are private; this page keeps only architecture, decisions and measured results, without company, product or customer names. The same techniques are public in my [Playwright](https://github.com/Kal9941/playwright-e2e-portfolio), [Selenium](https://github.com/Kal9941/selenium-java-cucumber-suite) and [Cypress](https://github.com/Kal9941/qa-cypress-portfolio) portfolios, which run against public demo applications.
+These suites were written as an employee, against the employer's products, backend and data. Under the Brazilian Software Law (Lei 9.609/98, art. 4), that code belongs to the employer, and my privacy commitments cover any data the tests touch. The repositories are private; this page keeps only architecture, decisions and measured results, without company, product or customer names. The same techniques are public in my [Playwright](https://github.com/Kal9941/playwright-e2e-suite), [Selenium](https://github.com/Kal9941/selenium-java-cucumber-suite) and [Cypress](https://github.com/Kal9941/cypress-bdd-suite) portfolios, which run against public demo applications.
 
 ---
 
